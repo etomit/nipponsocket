@@ -1,7 +1,7 @@
 {
   "name": "socket",
   "version": "1.0.0",
-  "description": "",
+  "description": "Serveur Socket.IO de synchronisation en temps réel des matchs (chrono, scores, fautes)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
